@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { RouterModule } from '@angular/router';
+import { RouterModule, Router } from '@angular/router';
 
 @Component({
   selector: 'app-portal',
@@ -9,5 +9,21 @@ import { RouterModule } from '@angular/router';
   styleUrl: './portal.css'
 })
 export class Portal {
+
+  constructor(private router: Router) {}
+
+  materiaAberta: number | null = null;
+
+  voltarLogin() {
+    this.router.navigate(['/']);
+  }
+
+  toggleMaterial(index: number) {
+    if (this.materiaAberta === index) {
+      this.materiaAberta = null;
+    } else {
+      this.materiaAberta = index;
+    }
+  }
 
 }

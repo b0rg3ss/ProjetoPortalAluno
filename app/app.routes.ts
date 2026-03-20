@@ -3,6 +3,6 @@ import { AcessoPortal } from './acesso-portal/acesso-portal';
 import { Portal } from './portal/portal';
 
 export const routes: Routes = [
-  { path: '', component: AcessoPortal }, 
-  { path: 'portal', component: Portal }, 
+  { path: '', component: AcessoPortal },
+  { path: 'portal', component: Portal }
 ];
