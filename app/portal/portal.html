@@ -1,0 +1,57 @@
+<header class="fixed top-0 w-full z-50 bg-white shadow">
+  <div class="flex items-center justify-between px-8 py-4">
+    <div class="text-2xl font-bold text-green-800">
+      Portal UNAMA
+    </div>
+
+    <nav class="flex gap-6">
+      <a routerLink="/portal">Calendário</a>
+      <a routerLink="/portal">Biblioteca</a>
+      <a routerLink="/portal">Laboratórios</a>
+      <a routerLink="/portal">Portal</a>
+      <a routerLink="/portal">Secretaria</a>
+    </nav>
+  </div>
+</header>
+
+<div class="flex pt-20">
+  
+  <aside class="w-64 bg-gray-100 p-4 min-h-screen">
+    <p class="font-bold mb-4">Área do Aluno</p>
+
+    <nav class="flex flex-col gap-2">
+      <a routerLink="/portal">Meus Cursos</a>
+      <a routerLink="/portal">Materiais</a>
+      <a routerLink="/portal">Frequência</a>
+      <a routerLink="/portal">Notas</a>
+      <a routerLink="/portal">Mensagens</a>
+    </nav>
+  </aside>
+
+  <main class="flex-1 p-8">
+    <h1 class="text-3xl font-bold mb-6">
+      Ciência da Computação
+    </h1>
+
+    <div class="grid grid-cols-2 gap-6">
+
+      <div class="bg-white p-6 rounded shadow">
+        <h2 class="font-bold">Arquitetura de Software</h2>
+        <p>Material de aula disponível</p>
+        <button class="mt-4 bg-green-600 text-white px-4 py-2 rounded">
+          Ver Material
+        </button>
+      </div>
+
+      <div class="bg-white p-6 rounded shadow">
+        <h2 class="font-bold">Banco de Dados</h2>
+        <p>Material de aula disponível</p>
+        <button class="mt-4 bg-green-600 text-white px-4 py-2 rounded">
+          Ver Material
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+</div>
